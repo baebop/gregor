@@ -325,7 +325,7 @@ function App() {
             <a href="/#biografie" onClick={() => setIsMenuOpen(false)}>Biografie</a>
             <a href="/#termine" onClick={() => setIsMenuOpen(false)}>Termine</a>
             <a href="/#repertoire" onClick={() => setIsMenuOpen(false)}>Repertoire</a>
-            <a href="/#gallerie" onClick={() => setIsMenuOpen(false)}>Gallerie</a>
+            <a href="/#galerie" onClick={() => setIsMenuOpen(false)}>Galerie</a>
             <a
               href="https://www.instagram.com/gregorinderkuppel/"
               target="_blank"
@@ -456,9 +456,9 @@ function App() {
               </div>
             </section>
 
-            <section id="gallerie" className="content-section gallerie-section" aria-labelledby="gallerie-title">
+            <section id="galerie" className="content-section galerie-section" aria-labelledby="galerie-title">
               <div className="section-inner">
-                <h2 className="section-title" id="gallerie-title">Gallerie</h2>
+                <h2 className="section-title" id="galerie-title">Galerie</h2>
                 <HiDriveGallery />
               </div>
             </section>
@@ -467,7 +467,7 @@ function App() {
 
         <footer className="site-footer">
           <a className="footer-logo" href="/#top" aria-label="Zur Startseite">
-            <img src="/logo.svg" alt="" />
+            <img src="/logo.svg" alt="" loading="lazy" decoding="async" />
           </a>
           <div className="footer-column">
             <h2>Social</h2>
